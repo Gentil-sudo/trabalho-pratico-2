@@ -96,12 +96,14 @@
   "usuarios": [
       {
             "id": 1,
-            "nome": "a",
+            "e-mail": "a",
+            "senha": "",
             "favoritos": []
       },
       {
             "id": 2,
-            "nome": "",
+            "e-mail": "",
+            "senha": "",
             "favoritos": []
       }
     ]

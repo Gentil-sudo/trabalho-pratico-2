@@ -43,7 +43,7 @@ async function carregarDados() {
     } catch {}
 
     try {
-        const obj = await tentarFetch('../filmes.json');
+        const obj = await tentarFetch('filmes.json');
         if (obj.filmes && Array.isArray(obj.filmes)) return obj.filmes;
         if (Array.isArray(obj)) return obj;
     } catch {}

@@ -1,0 +1,108 @@
+{
+  "filmes": [
+    {
+      "id": 1,
+      "nome": "Oppenheimer",
+      "descricao": "A história do homem que mudou o mundo.",
+      "conteudo": "Filme biográfico dirigido por Christopher Nolan sobre J. Robert Oppenheimer e o desenvolvimento da bomba atômica durante o Projeto Manhattan.",
+      "diretor": "Christopher Nolan",
+      "ano": 2023,
+      "duracao": "180 min",
+      "genero": "Drama, História",
+      "nota": "8.3",
+      "destaque": true,
+      "imagem_principal": "https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "J. Robert Oppenheimer",
+          "imagem": "https://image.tmdb.org/t/p/original/fm6KqXpk3M2HVveHwCrBSSBaO0V.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "Projeto Manhattan",
+          "imagem": "https://image.tmdb.org/t/p/original/cTNYRUTXkBgPH3wP3kmPUB5U6dA.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Teste Trinity",
+          "imagem": "https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+        }
+      ]
+    },
+
+    {
+      "id": 2,
+      "nome": "Interestelar",
+      "descricao": "Uma jornada além das estrelas.",
+      "conteudo": "Astronautas atravessam um buraco de minhoca em busca de um novo lar para a humanidade.",
+      "diretor": "Christopher Nolan",
+      "ano": 2014,
+      "duracao": "169 min",
+      "genero": "Ficção Científica",
+      "nota": "8.7",
+      "destaque": true,
+      "imagem_principal": "https://image.tmdb.org/t/p/original/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Nave Endurance",
+          "imagem": "https://image.tmdb.org/t/p/original/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "Exploração Espacial",
+          "imagem": "https://image.tmdb.org/t/p/original/xJHokMbljvjADYdit5fK5VQsXEG.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Buraco de Minhoca",
+          "imagem": "https://image.tmdb.org/t/p/original/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+        }
+      ]
+    },
+
+    {
+      "id": 3,
+      "nome": "A Origem",
+      "descricao": "O mundo dos sonhos.",
+      "conteudo": "Um especialista invade sonhos para roubar segredos corporativos, mas recebe a missão de implantar uma ideia na mente de alguém.",
+      "diretor": "Christopher Nolan",
+      "ano": 2010,
+      "duracao": "148 min",
+      "genero": "Ficção Científica, Suspense",
+      "nota": "8.8",
+      "destaque": true,
+      "imagem_principal": "https://image.tmdb.org/t/p/original/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg",
+      "fotos": [
+        {
+          "id": 1,
+          "titulo": "Mundo dos Sonhos",
+          "imagem": "https://image.tmdb.org/t/p/original/s2bT29y0ngXxxu2IA8AOzzXTRhd.jpg"
+        },
+        {
+          "id": 2,
+          "titulo": "Equipe da Missão",
+          "imagem": "https://image.tmdb.org/t/p/original/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg"
+        },
+        {
+          "id": 3,
+          "titulo": "Arquitetura Impossível",
+          "imagem": "https://image.tmdb.org/t/p/original/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg"
+        }
+      ]
+    }
+  ],
+  "usuarios": [
+      {
+            "id": 1,
+            "nome": "a",
+            "favoritos": []
+      },
+      {
+            "id": 2,
+            "nome": "",
+            "favoritos": []
+      }
+    ]
+}
